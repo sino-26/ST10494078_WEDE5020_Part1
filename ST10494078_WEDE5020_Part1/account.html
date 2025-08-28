@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick n Pay • My Account</title>
+  <link rel="stylesheet" href="css/style.css"> 
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="logo"></span> Pick n Pay
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="account.html" class="active">My Account</a>
+    </nav>
+    <!-- Cart icon (top right) -->
+    <div class="cart-icon">
+      <a href="cart.html">🛒</a>
+    </div>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>My Account</h1>
+  
+  <!-- Show user info -->
+  <p>Welcome: <span data-user>Guest</span></p>
+  <button onclick="handleLogout()">Logout</button>
+
+  <div class="row">
+    <!-- Register -->
+    <div class="col">
+      <h2>Register</h2>
+      <form onsubmit="handleRegister(event)">
+        <input class="input" type="text" name="name" placeholder="Full Name" required>
+        <input class="input" type="email" name="email" placeholder="Email" required>
+        <input class="input" type="password" name="password" placeholder="Password" required>
+        <button class="button" type="submit">Register</button>
+      </form>
+    </div>
+
+    <!-- Login -->
+    <div class="col">
+      <h2>Login</h2>
+      <form onsubmit="handleLogin(event)">
+        <input class="input" type="email" name="email" placeholder="Email" required>
+        <input class="input" type="password" name="password" placeholder="Password" required>
+        <button class="button" type="submit">Login</button>
+        </form>
+    </div>

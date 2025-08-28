@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pick n Pay • Cart</title>
+  <link rel="stylesheet" href="css/style.css"> 
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="logo"></span> Pick n Pay
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="account.html">My Account</a>
+      </nav>
+      <!-- Cart icon -->
+      <div class="cart-icon">
+        <a href="cart.html">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cart Section -->
+  <main class="container section">
+    <h1>My Cart</h1>
+    <!-- This is where app.js will inject cart items -->
+    <div id="cart-wrap"></div>
+    <div id="cart-summary" class="row"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container bottom">
+      © 2025 Pick n Pay | All Rights Reserved
+    </div>
+  </footer>
+</body>
+</html>

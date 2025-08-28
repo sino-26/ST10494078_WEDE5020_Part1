@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick n Pay • Contact</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Pick n Pay</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="account.html">My Account</a></li>
+      </ul>
+      <div class="cart-icon">
+        <a href="cart.html">🛒</a>
+      </div>
+    </nav>
+  </header>  
+
+  <main class="container section">
+    <h1>Contact Us</h1>
+
+    <!-- Contact Form -->
+    <form>
+      <label for="name">Name</label>
+      <input class="input" id="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input class="input" id="email" type="email" required>
+
+      <label for="message">Message</label>
+      <textarea class="input" id="message" required></textarea>
+
+      <button class="button" type="submit">Send</button>
+    </form>
+
+    <!-- Locations -->
+    <h2>Our Stores</h2>
+    <div class="locations">
+      <div class="location">
+        <h3>Johannesburg Store</h3>
+        <p>123 Main Street, Sandton, Johannesburg</p>
+        <p><strong>Phone:</strong> +27 11 123 4567</p>
+        <p><strong>Email:</strong> jhb@picknpay.co.za</p>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.002!2d28.0567!3d-26.1076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950dcd1234567%3A0xabcdef!2sSandton%20City!5e0!3m2!1sen!2sza!4v1234567890" 
+          width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+
+      <div class="location">
+        <h3>Cape Town Store</h3>
+        <p>45 Long Street, Cape Town CBD, Cape Town</p>
+        <p><strong>Phone:</strong> +27 21 765 4321</p>
+        <p><strong>Email:</strong> cpt@picknpay.co.za</p>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.002!2d18.4180!3d-33.9249!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e3f3ab1234567%3A0xabcdef!2sLong%20Street!5e0!3m2!1sen!2sza!4v1234567890" 
+          width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq">FAQs</h2>
+    <p>
+      <strong>Q:</strong> When does the T-shirt special end? <br>
+      <strong>A:</strong> 22nd of September
+    </p>
+  </main>
+
+  <footer>
+    <div class="container bottom">
+      © All product names/images are placeholders.
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="app.js"></script>
+</body>
+</html>
